@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Eazy Flow</title>
+        <link href="assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+        <link href="assets/vendor/fontawesome/css/all.css" rel="stylesheet">
+        <link href="assets/css/outlined.css" rel="stylesheet">
+        <link href="assets/css/inter.css" rel="stylesheet">
+        <link href="assets/css/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+       <div class="wrapper">
+            <aside class="sidebar d-flex flex-column p-3">
+                <div class="d-flex align-items-center mb-4 px-2">
+                    <div class="custom-bg rounded-3 p-2 me-2 w-10 h-10">
+                        <span class="material-symbols-outlined text-white">dataset</span>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold text-uppercase mb-0">Eazyflow</h6>
+                        <p class="text-muted mb-0 font-10">HCM ORCHESTRATOR</p>
+                    </div>
+                </div>
+
+                <nav class="nav flex-column">
+                    <a class="nav-link active menu-toggle" href="#recruitment" data-bs-toggle="collapse">
+                        <div class="d-flex justify-content-between w-100">
+                            <div class="d-flex align-items-center">
+                                <span class="material-symbols-outlined me-3">person_search</span>
+                                <span>Recruitment</span>
+                            </div>
+                            <span class="material-symbols-outlined arrow">chevron_right</span>
+                        </div>
+                    </a>
+                    <div id="recruitment" class="collapse show">
+                       <ul class="nav flex-column ms-3 mt-3 gap-2">
+                            <li class="nav-item">
+                                <a class="nav-link" href="initiate-request.html">
+                                    <span class="material-symbols-outlined pe-3">tips_and_updates</span>
+                                    Initiate Request
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="approval-queue.html">
+                                    <span class="material-symbols-outlined pe-3">approval</span>
+                                    Approval Queue
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="requisition.html">
+                                    <span class="material-symbols-outlined pe-3">article</span>
+                                    Requisition
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="job-creation.html">
+                                    <span class="material-symbols-outlined pe-3">work</span>
+                                    Job Creation
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+
+                <div class="mt-auto border-top pt-3">
+                    <a class="nav-link" href="#">
+                        <span class="material-symbols-outlined me-3">settings</span>
+                        Settings
+                    </a>
+                    <a class="nav-link" href="#">
+                        <span class="material-symbols-outlined me-3">contact_support</span>
+                        Support
+                    </a>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <header class="border-bottom px-4 py-3 d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="flex-grow-1">
+                            <div class="input-group">
+                                <span class="input-group-text bg-white border-0">
+                                    <span class="material-symbols-outlined">search</span>
+                                </span>
+                                <input type="text" class="form-control bg-white border-0 shadow-none" placeholder="Search talent pool...">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="p-2 d-flex align-items-center">
+                            <span class="material-symbols-outlined">notifications</span>
+                        </div>
+                        <div class="p-2 d-flex align-items-center">
+                            <span class="material-symbols-outlined">help_outline</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 border-start border-2 border-secondary">
+                            <div class="text-end ps-3">
+                                <p class="font-12 mb-0 fw-bold">Basit Awan</p>
+                                <p class="font-10 mb-0 fw-medium">HR Manager</p>
+                            </div>
+                            <img src="assets/images/user/unnamed.png" class="rounded-3 profile-image" alt="Profile">
+                        </div>
+                    </div>
+                </header>
+
+                <div class="content-scroll" id="manager">
+                    <div class="row">
+                        <div class="col-lg-8">
+                            <div class="d-flex gap-3 mb-3">
+                                <span class="badge bg-success-subtle text-success font-12 mb-0 rounded-pill">Manager Approval</span>
+                                <span class="badge bg-primary-subtle text-primary font-12 mb-0 rounded-pill">Step 2 of 7</span>
+                            </div>
+                            <h1 class="mb-0">Line Manager Approval</h1>
+                            <p class="text-muted mb-0">Review the requisition details submitted for the Senior Product Designer role. Please ensure budget alignment and headcount availability.</p>
+                        </div>
+                    </div>
+
+                    <div class="row mt-4">
+                        <div class="col-lg-9">
+                            <div class="card custom-card mb-4">
+                                <div class="d-flex justify-content-between">
+                                    <h4 class="mb-0">Requisition Summary</h4>
+                                    <span class="badge bg-primary-subtle text-primary font-12 mb-0 rounded-pill text-uppercase align-content-center">Priority: High</span>
+                                </div>
+                                <div class="row mt-4">
+                                    <div class="col-md-6 mb-3">
+                                        <span class="text-muted font-14">Position Title</span>
+                                        <p class="mb-0 fw-bold">Dot Net Developer</p>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <span class="text-muted font-14">Department</span>
+                                        <p class="mb-0 fw-bold">Web Developer</p>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <span class="text-muted font-14">Hiring Manager</span>
+                                        <p class="mb-0 fw-bold">Furqan</p>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <span class="text-muted font-14">Budget</span>
+                                        <p class="mb-0 fw-bold">Rs. 35,000</p>
+                                    </div>
+                                    <div class="col-12">
+                                        <span class="text-muted font-14">Reason For Hire</span>
+                                        <p class="mb-0 fw-bold">Scaling the Core Experience team to support the new enterprise vertical.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card custom-card">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <label for="business" class="form-label">Decision Comments</label>
+                                        <textarea class="form-control" id="business" rows="3">Provide context for your approval or specific reasons for rejection</textarea>
+                                    </div>
+                                    <div class="col-12 mt-4">
+                                        <div class="d-flex justify-content-end gap-3">
+                                            <button type="button" class="btn bg-red px-4 py-3"><i class="fa-solid fa-xmark pe-2"></i>Reject requisition</button>
+                                            <button type="button" onclick="showCEO()" class="btn bg-blue text-white px-4 py-3">Approve requisition <i class="fa-solid fa-chevron-right ps-2"></i></button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3">
+                            <div class="bd-gray card rounded-4 position-relative overflow-hidden">
+                                <h4 class="mb-4">Approval Workflow</h4>
+                                <div class="workflow-step step-completed">
+                                    <div class="step-number">1</div>
+                                    <div class="step-label">
+                                        <p class="mb-0">Initiator</p>
+                                        <span class="font-12 text-muted">1 day ago</span>
+                                    </div>
+                                    <div class="status-badge">COMPLETED</div>
+                                </div>
+                                <div class="workflow-step step-active">
+                                    <div class="step-number">2</div>
+                                    <div class="step-label">Line Manager</div>
+                                    <div class="status-badge">ACTIVE</div>
+                                </div>
+                                <div class="workflow-step step-pending pb-0">
+                                    <div class="step-number">3</div>
+                                    <div class="step-label">CEO</div>
+                                </div>
+                            </div>
+                            <div class="bd-gray card rounded-4 position-relative overflow-hidden mt-4">
+                                <h4 class="mb-4">Initiator Insight</h4>
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/user/unnamed.png" class="rounded-3" alt="Profile" width="44" height="44">
+                                    <div>
+                                        <p class="font-16 mb-0 fw-bold">Furqan</p>
+                                        <p class="font-12 mb-0 fw-medium">Project Manager</p>
+                                    </div>
+                                </div>
+                                <p class="mb-0 font-14 mt-3 fst-italic">"This role is critical for the Q3 roadmap. We've already had preliminary interest from top-tier talent"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-scroll" id="ceo">
+                    <div class="row">
+                        <div class="col-lg-8">
+                            <div class="d-flex gap-3 mb-3">
+                                <span class="badge bg-success-subtle text-success font-12 mb-0 rounded-pill">CEO Approval</span>
+                                <span class="badge bg-primary-subtle text-primary font-12 mb-0 rounded-pill">Step 3 of 7</span>
+                            </div>
+                            <h1 class="mb-0">Executive Requisition Approval</h1>
+                            <p class="text-muted mb-0">Final strategic validation for the Dot Net Developer position in the BMC Solution.</p>
+                        </div>
+                    </div>
+
+                    <div class="row mt-4">
+                        <div class="col-lg-9">
+                            <div class="card custom-card mb-4">
+                                <div class="d-flex justify-content-between">
+                                    <h4 class="mb-0">Requisition Summary</h4>
+                                    <span class="badge bg-primary-subtle text-primary font-12 mb-0 rounded-pill text-uppercase align-content-center">Priority: High</span>
+                                </div>
+                                <div class="row mt-4">
+                                    <div class="col-md-6 mb-3">
+                                        <span class="text-muted font-14">Position Title</span>
+                                        <p class="mb-0 fw-bold">Dot Net Developer</p>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <span class="text-muted font-14">Department</span>
+                                        <p class="mb-0 fw-bold">Web Developer</p>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <span class="text-muted font-14">Hiring Manager</span>
+                                        <p class="mb-0 fw-bold">Furqan</p>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <span class="text-muted font-14">Budget</span>
+                                        <p class="mb-0 fw-bold">Rs. 35,000</p>
+                                    </div>
+                                    <div class="col-12">
+                                        <span class="text-muted font-14">Reason For Hire</span>
+                                        <p class="mb-0 fw-bold">Scaling the Core Experience team to support the new enterprise vertical.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card custom-card">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <label for="business" class="form-label">Decision Comments</label>
+                                        <p class="mb-0 fw-bold">Provide context for your approval or specific reasons for rejection</p>
+                                    </div>
+                                    <div class="col-12 mt-4">
+                                        <div class="d-flex justify-content-end gap-3">
+                                            <button type="button" onclick="showManager()" class="btn bg-red px-4 py-3">Request More Info <i class="fa-regular fa-message ps-2"></i></button>
+                                            <a href="requisition.html" class="btn bg-blue text-white px-4 py-3">Authorize Here <i class="fa-solid fa-arrow-right ps-2"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3">
+                            <div class="bd-gray card rounded-4 position-relative overflow-hidden">
+                                <h4 class="mb-4">Approval Workflow</h4>
+                                <div class="workflow-step step-completed">
+                                    <div class="step-number">1</div>
+                                    <div class="step-label">
+                                        <p class="mb-0">Initiator</p>
+                                        <span class="font-12 text-muted">1 day ago</span>
+                                    </div>
+                                    <div class="status-badge">COMPLETED</div>
+                                    
+                                </div>
+                                <div class="workflow-step step-completed">
+                                    <div class="step-number">2</div>
+                                    <div class="step-label">
+                                        <p class="mb-0">Line Manager</p>
+                                        <span class="font-12 text-muted">2 hours ago</span>
+                                    </div>
+                                    <div class="status-badge">COMPLETED</div>
+                                </div>
+                                <div class="workflow-step step-active pb-0">
+                                    <div class="step-number">3</div>
+                                    <div class="step-label">CEO</div>
+                                    <div class="status-badge">ACTIVE</div>
+                                </div>
+                            </div>
+                            <div class="bd-gray card rounded-4 position-relative overflow-hidden mt-4">
+                                <h4 class="mb-4">Initiator Insight</h4>
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/user/unnamed.png" class="rounded-3" alt="Profile" width="44" height="44">
+                                    <div>
+                                        <p class="font-16 mb-0 fw-bold">Furqan</p>
+                                        <p class="font-12 mb-0 fw-medium">Project Manager</p>
+                                    </div>
+                                </div>
+                                <p class="mb-0 font-14 mt-3 fst-italic">"This role is critical for the Q3 roadmap. We've already had preliminary interest from top-tier talent"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </body>
+
+    <script type="text/javascript" src="assets/vendor/jquery/jquery.min.js"></script>
+    <script type="text/javascript" src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+
+    <script>
+        function showCEO() {
+            document.getElementById("manager").style.display = "none";
+            document.getElementById("ceo").style.display = "block";
+        }
+
+        function showManager() {
+            document.getElementById("ceo").style.display = "none";
+            document.getElementById("manager").style.display = "block";
+        }
+    </script>
+</html>

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Eazy Flow</title>
+        <link href="assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+        <link href="assets/vendor/fontawesome/css/all.css" rel="stylesheet">
+        <link href="assets/css/outlined.css" rel="stylesheet">
+        <link href="assets/css/inter.css" rel="stylesheet">
+        <link href="assets/css/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+       <div class="wrapper">
+            <aside class="sidebar d-flex flex-column p-3">
+                <div class="d-flex align-items-center mb-4 px-2">
+                    <div class="custom-bg rounded-3 p-2 me-2 w-10 h-10">
+                        <span class="material-symbols-outlined text-white">dataset</span>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold text-uppercase mb-0">Eazyflow</h6>
+                        <p class="text-muted mb-0 font-10">HCM ORCHESTRATOR</p>
+                    </div>
+                </div>
+
+                <nav class="nav flex-column">
+                    <a class="nav-link active menu-toggle" href="#recruitment" data-bs-toggle="collapse">
+                        <div class="d-flex justify-content-between w-100">
+                            <div class="d-flex align-items-center">
+                                <span class="material-symbols-outlined me-3">person_search</span>
+                                <span>Recruitment</span>
+                            </div>
+                            <span class="material-symbols-outlined arrow">chevron_right</span>
+                        </div>
+                    </a>
+                    <div id="recruitment" class="collapse show">
+                       <ul class="nav flex-column ms-3 mt-3 gap-2">
+                            <li class="nav-item">
+                                <a class="nav-link" href="initiate-request.html">
+                                    <span class="material-symbols-outlined pe-3">tips_and_updates</span>
+                                    Initiate Request
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="approval-queue.html">
+                                    <span class="material-symbols-outlined pe-3">approval</span>
+                                    Approval Queue
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="requisition.html">
+                                    <span class="material-symbols-outlined pe-3">article</span>
+                                    Requisition
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="job-creation.html">
+                                    <span class="material-symbols-outlined pe-3">work</span>
+                                    Job Creation
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+
+                <div class="mt-auto border-top pt-3">
+                    <a class="nav-link" href="#">
+                        <span class="material-symbols-outlined me-3">settings</span>
+                        Settings
+                    </a>
+                    <a class="nav-link" href="#">
+                        <span class="material-symbols-outlined me-3">contact_support</span>
+                        Support
+                    </a>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <header class="border-bottom px-4 py-3 d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="flex-grow-1">
+                            <div class="input-group">
+                                <span class="input-group-text bg-white border-0">
+                                    <span class="material-symbols-outlined">search</span>
+                                </span>
+                                <input type="text" class="form-control bg-white border-0 shadow-none" placeholder="Search talent pool...">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="p-2 d-flex align-items-center">
+                            <span class="material-symbols-outlined">notifications</span>
+                        </div>
+                        <div class="p-2 d-flex align-items-center">
+                            <span class="material-symbols-outlined">help_outline</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 border-start border-2 border-secondary">
+                            <div class="text-end ps-3">
+                                <p class="font-12 mb-0 fw-bold">Basit Awan</p>
+                                <p class="font-10 mb-0 fw-medium">HR Manager</p>
+                            </div>
+                            <img src="assets/images/user/unnamed.png" class="rounded-3 profile-image" alt="Profile">
+                        </div>
+                    </div>
+                </header>
+
+                <div class="content-scroll" id="inbox">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="d-flex gap-3 mb-3">
+                                <span class="badge bg-success-subtle text-success font-12 mb-0 rounded-pill">Requisition Processing</span>
+                                <span class="badge bg-primary-subtle text-primary font-12 mb-0 rounded-pill">Step 4 of 7</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-end">
+                                <div>
+                                    <h1 class="mb-0">Requisition Inbox</h1>
+                                    <p class="text-muted mb-0">Manage and process approved hiring request from organizational leadership.</p>
+                                </div>
+                                <div>
+                                    <button type="button" class="btn bg-green text-white px-4 py-2"><i class="fa-solid fa-filter pe-2"></i>Filter</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card custom-card">
+                                <div class="d-flex justify-content-between align-items-start mb-4">
+                                    <i class="fa-regular fa-clipboard-clock"></i>
+                                    <span class="font-12 fw-bold text-uppercase">Pending Actions</span>
+                                </div>
+                                <h4 class="mb-0">12</h4>
+                                <p class="mb-0 font-14">Requisitions awaiting HR setup</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card custom-card bg-primary-container">
+                                <div class="d-flex justify-content-between align-items-start mb-4">
+                                    <i class="fa-regular fa-badge-check text-white"></i>
+                                    <span class="font-12 fw-bold text-uppercase text-white">Pending Actions</span>
+                                </div>
+                                <h4 class="mb-0 text-white">04</h4>
+                                <p class="mb-0 font-14 text-white">New request ready for processing</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card custom-card">
+                                <div class="d-flex justify-content-between align-items-start mb-4">
+                                    <i class="fa-regular fa-stopwatch"></i>
+                                    <span class="font-12 fw-bold text-uppercase">Avg. Tat</span>
+                                </div>
+                                <h4 class="mb-0">1.8d</h4>
+                                <p class="mb-0 font-14">Turnaround time for approval</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-4">
+                        <div class="col-12">
+                            <div class="card custom-card border-green">
+                                <div class="d-flex flex-col flex-row align-items-center justify-content-between gap-3">
+                                    <div class="d-flex items-start gap-3">
+                                        <div class="w-12 h-12 rounded bg-secondary-container d-flex align-items-center justify-content-center">
+                                            <i class="fa-solid fa-code"></i>
+                                        </div>
+                                        <div>
+                                            <div class="d-flex align-items-center gap-3 mb-1">
+                                            <h3 class="mb-0">Dot Net Developer</h3> 
+                                                <span class="badge bg-success-subtle text-success font-12 mb-0 rounded-pill">PRIORITY</span>
+                                            </div>
+                                            <div class="d-flex flex-wrap gap-3">
+                                                <span class="d-flex align-items-center gap-1">
+                                                    <i class="fa-regular fa-building"></i>
+                                                    Developer
+                                                </span> 
+                                                <span class="d-flex align-items-center gap-1">
+                                                    <i class="fa-regular fa-location-pin"></i>
+                                                    Karachi (On-Site)
+                                                </span>
+                                                <span class="d-flex align-items-center gap-1">
+                                                    <i class="fa-regular fa-rupee-sign"></i>
+                                                    35,000
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex flex-column align-items-end gap-2">
+                                        <div class="d-flex">
+                                            <img alt="Approver" class="w-8 h-8 rounded-pill" data-alt="portrait of a male CEO in a minimalist white background" src="assets/images/user/user-2.png" />
+                                            <img alt="Approver" class="w-8 h-8 rounded-pill border-2 border-white ms-n3" data-alt="portrait of a female department manager in a modern office" src="assets/images/user/user-3.png" />
+                                            <div class="w-8 h-8 rounded-pill bg-secondary text-white d-flex align-items-center justify-content-center font-12  ms-n3">+2</div>
+                                        </div>
+                                        <p class="font-12 fw-bold text-uppercase">Approved by CEO &amp; HR Lead</p>
+                                    </div>
+                                </div>
+                                <div class="mt-5 d-flex flex-row justify-content-between align-items-center gap-4">
+                                    <div class="d-flex align-items-center gap-4">
+                                        <div class="d-flex flex-column">
+                                            <span class="font-10 text-uppercase fw-bold">Request Date</span>
+                                            <span class="font-14 fw-semibold text-blue">Oct 24, 2023</span>
+                                        </div>
+                                        <div class="d-flex flex-column">
+                                            <span class="font-10 text-uppercase fw-bold">Approval Date</span>
+                                            <span class="font-14 fw-semibold text-blue">Today, 09:12 AM</span>
+                                        </div>
+                                        <div class="d-flex flex-column">
+                                            <span class="font-10 text-uppercase fw-bold">Confidence</span>
+                                            <span class="badge bg-warning-subtle text-warning font-12 mb-0 rounded-pill">98% Match</span>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex gap-3">
+                                        <button type="button" class="btn bg-green text-white px-4 py-2"><i class="fa-regular fa-eye pe-2"></i>View Details</button>
+                                        <button onclick="showProcess()" class="btn bg-blue text-white px-4 py-2e">Process Request <i class="fa-solid fa-chevron-right ps-2"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card custom-card mt-3">
+                                <div class="d-flex flex-col flex-row align-items-center justify-content-between gap-3">
+                                    <div class="d-flex items-start gap-3">
+                                        <div class="w-12 h-12 rounded bg-secondary-container d-flex align-items-center justify-content-center">
+                                            <i class="fa-regular fa-brush"></i>
+                                        </div>
+                                        <div>
+                                            <div class="d-flex align-items-center gap-3 mb-1">
+                                            <h3 class="mb-0">Junior Graphics Designer</h3>
+                                            </div>
+                                            <div class="d-flex flex-wrap gap-3">
+                                                <span class="d-flex align-items-center gap-1">
+                                                    <i class="fa-regular fa-building"></i>
+                                                    Designer
+                                                </span> 
+                                                <span class="d-flex align-items-center gap-1">
+                                                    <i class="fa-regular fa-location-pin"></i>
+                                                    Karachi (On-Site)
+                                                </span>
+                                                <span class="d-flex align-items-center gap-1">
+                                                    <i class="fa-regular fa-rupee-sign"></i>
+                                                    25,000
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex flex-column align-items-end gap-2">
+                                        <div class="d-flex">
+                                            <img alt="Approver" class="w-8 h-8 rounded-pill" data-alt="portrait of a male CEO in a minimalist white background" src="assets/images/user/user-2.png" />
+                                            <div class="w-8 h-8 rounded-pill bg-secondary text-white d-flex align-items-center justify-content-center font-12 ms-n3">+1</div>
+                                        </div>
+                                        <p class="font-12 fw-bold text-uppercase">Approved by CEO &amp; HR Lead</p>
+                                    </div>
+                                </div>
+                                <div class="mt-5 d-flex flex-row justify-content-between align-items-center gap-4">
+                                    <div class="d-flex align-items-center gap-4">
+                                        <div class="d-flex flex-column">
+                                            <span class="font-10 text-uppercase fw-bold">Request Date</span>
+                                            <span class="font-14 fw-semibold text-blue">Oct 24, 2023</span>
+                                        </div>
+                                        <div class="d-flex flex-column">
+                                            <span class="font-10 text-uppercase fw-bold">Approval Date</span>
+                                            <span class="font-14 fw-semibold text-blue">Today, 09:12 AM</span>
+                                        </div>
+                                        <div class="d-flex flex-column">
+                                            <span class="font-10 text-uppercase fw-bold">Confidence</span>
+                                            <span class="badge bg-secondary-subtle text-secondary font-12 mb-0 rounded-pill">98% Match</span>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex gap-3">
+                                        <button type="button" class="btn bg-green text-white px-4 py-2"><i class="fa-regular fa-eye pe-2"></i>View Details</button>
+                                        <button onclick="showProcess()" class="btn bg-blue text-white px-4 py-2e">Process Request <i class="fa-solid fa-chevron-right ps-2"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card custom-card mt-3">
+                                <div class="d-flex flex-col flex-row align-items-center justify-content-between gap-3">
+                                    <div class="d-flex items-start gap-3">
+                                        <div class="w-12 h-12 rounded bg-secondary-container d-flex align-items-center justify-content-center">
+                                            <i class="fa-regular fa-user"></i>
+                                        </div>
+                                        <div>
+                                            <div class="d-flex align-items-center gap-3 mb-1">
+                                                <h3 class="mb-0">Senior Business Analyst</h3> 
+                                            </div>
+                                            <div class="d-flex flex-wrap gap-3">
+                                                <span class="d-flex align-items-center gap-1">
+                                                    <i class="fa-regular fa-building"></i>
+                                                    Business
+                                                </span> 
+                                                <span class="d-flex align-items-center gap-1">
+                                                    <i class="fa-regular fa-location-pin"></i>
+                                                    Karachi (On-Site)
+                                                </span>
+                                                <span class="d-flex align-items-center gap-1">
+                                                    <i class="fa-regular fa-rupee-sign"></i>
+                                                    80,000
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex flex-column align-items-end gap-2">
+                                        <div class="d-flex">
+                                            <img alt="Approver" class="w-8 h-8 rounded-pill" data-alt="portrait of a male CEO in a minimalist white background" src="assets/images/user/user-2.png" />
+                                        </div>
+                                        <p class="font-12 fw-bold text-uppercase">Approved by CEO &amp; HR Lead</p>
+                                    </div>
+                                </div>
+                                <div class="mt-5 d-flex flex-row justify-content-between align-items-center gap-4">
+                                    <div class="d-flex align-items-center gap-4">
+                                        <div class="d-flex flex-column">
+                                            <span class="font-10 text-uppercase fw-bold">Request Date</span>
+                                            <span class="font-14 fw-semibold text-blue">Oct 24, 2023</span>
+                                        </div>
+                                        <div class="d-flex flex-column">
+                                            <span class="font-10 text-uppercase fw-bold">Approval Date</span>
+                                            <span class="font-14 fw-semibold text-blue">Today, 09:12 AM</span>
+                                        </div>
+                                        <div class="d-flex flex-column">
+                                            <span class="font-10 text-uppercase fw-bold">Confidence</span>
+                                            <span class="badge bg-secondary-subtle text-secondary font-12 mb-0 rounded-pill">98% Match</span>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex gap-3">
+                                        <button type="button" class="btn bg-green text-white px-4 py-2"><i class="fa-regular fa-eye pe-2"></i>View Details</button>
+                                        <button onclick="showProcess()" class="btn bg-blue text-white px-4 py-2e">Process Request <i class="fa-solid fa-chevron-right ps-2"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-scroll" id="process">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="d-flex gap-3 mb-3">
+                                <span class="badge bg-success-subtle text-success font-12 mb-0 rounded-pill">Requisition Process Status</span>
+                                <span class="badge bg-primary-subtle text-primary font-12 mb-0 rounded-pill">Step 5 of 7</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-end">
+                                <div>
+                                    <h1 class="mb-0">Requisition Process</h1>
+                                    <p class="text-muted mb-0">Requisition send to initiator for job description.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-4">
+                        <div class="col-lg-9">
+                            <div class="card custom-card">
+                                <div class="d-flex align-items-center gap-4">
+                                    <div class="w-14 h-14 d-flex align-items-center justify-content-center">
+                                        <img alt="Initiator profile" src="assets/images/user/unnamed.png" class="img-fluid rounded">
+                                    </div>
+                                    <div>
+                                        <h3 class="text-title-md fw-semibold mb-1">Sent to: Sarah Jenkins</h3>
+                                        <p class="mb-0">Senior Hiring Manager • Product Engineering</p>
+                                        <div class="mt-1 d-flex align-items-center gap-2 font-14 text-green fw-semibold">
+                                            <i class="fa-regular fa-clock"></i>
+                                            <span>Awaiting response (Est. 2-4 hours)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row mt-3">
+                                    <div class="col-md-4">
+                                        <div class="card h-100 p-4 rounded bd-gray">
+                                            <label class="block text-label-sm font-bold text-on-surface-variant mb-2 uppercase tracking-wider">Requisition ID</label>
+                                            <p class="text-body-md fw-semibold text-blue">#RF-2024-0892</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card h-100 p-4 rounded bd-gray">
+                                            <label class="block text-label-sm font-bold text-on-surface-variant mb-2 uppercase tracking-wider">Position Title</label>
+                                            <p class="text-body-md fw-bold text-blue">Senior Cloud Architect</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card h-100 p-4 rounded bd-gray">
+                                            <label class="block text-label-sm font-bold text-on-surface-variant mb-2 uppercase tracking-wider">Requested Actions</label>
+                                            <ul class="text-body-md text-on-surface-variant mb-0">
+                                                <li class="flex items-center gap-2">Define core technical competencies </li>
+                                                <li class="flex items-center gap-2">Set interview panel preferences </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3">
+                            <div class="card custom-card">
+                                <div class="d-grid gap-2">
+                                    <button type="button" class="btn bg-blue text-white px-4 py-3">Send To Initiator <i class="fa-solid fa-chevron-right ps-2"></i></button>
+                                    <button type="button" onclick="showInbox()" class="btn bg-red px-4 py-3"><i class="fa-solid fa-arrow-left pe-2"></i>Back</button>
+                                </div>
+                            </div>
+                            <div class="card custom-card bg-warning-subtle text-warning mt-3">
+                               <div class="d-flex gap-4">
+                                    <i class="fa-solid fa-circle-info"></i>
+                                    <div>
+                                        <h5 class="fw-bold text-warning text-uppercase mb-1">Recruiter Note</h5>
+                                        <p class="mb-0">An automated reminder will be sent to the Initiator if no action is taken within 24 hours. </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </body>
+
+    <script type="text/javascript" src="assets/vendor/jquery/jquery.min.js"></script>
+    <script type="text/javascript" src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script>
+        function showProcess() {
+            document.getElementById("inbox").style.display = "none";
+            document.getElementById("process").style.display = "block";
+        }
+
+        function showInbox() {
+            document.getElementById("process").style.display = "none";
+            document.getElementById("inbox").style.display = "block";
+        }
+    </script>
+</html>
