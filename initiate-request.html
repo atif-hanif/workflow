@@ -60,6 +60,18 @@
                                     Job Creation
                                 </a>
                             </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="job-list.html">
+                                    <span class="material-symbols-outlined pe-3">work</span>
+                                    Jobs List
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="recruitment.html">
+                                    <span class="material-symbols-outlined pe-3">person_search</span>
+                                    Recruitment
+                                </a>
+                            </li>
                         </ul>
                     </div>
                 </nav>
@@ -136,15 +148,15 @@
                                                 <option value="mobile-app">Mobile App Developer</option>
                                             </select>
                                         </div>
-                                        <div class="col-md-4 mb-3">
+                                        <div class="col-md-6 mb-3">
                                             <label for="date" class="form-label">Start Date</label>
                                             <input type="date" class="form-control" id="date">
                                         </div>
-                                        <div class="col-md-4 mb-3">
+                                        <div class="col-md-6 mb-3">
                                             <label for="budget" class="form-label">Budget Allocation</label>
                                             <input type="number" class="form-control" id="budget" placeholder="Budget">
                                         </div>
-                                        <div class="col-md-4 mb-3 mt-lg-auto">
+                                        <div class="col-md-6 mb-3 mt-lg-auto">
                                             <label for="priority" class="form-label">Priority Level</label>
                                             <div class="" role="group" aria-label="Basic radio toggle button group">
                                                 <input type="radio" class="btn-check" name="priority" id="low" autocomplete="off" >
@@ -157,14 +169,18 @@
                                                 <label class="btn btn-secondary px-4" for="high">High</label>
                                             </div>
                                         </div>
+                                        <div class="col-md-6 mb-3 mt-lg-auto">
+                                            <label for="documents" class="form-label">Upload Documents</label>
+                                            <input class="form-control" type="file" id="documents">
+                                        </div>
                                         <div class="col-12 mb-3">
-                                            <label for="business" class="form-label">Business Justification</label>
-                                            <textarea class="form-control" id="business" rows="3">Business Justification</textarea>
+                                            <label for="business" class="form-label">Reason Fore Hire</label>
+                                            <textarea class="form-control" id="business" rows="3">Reason Fore Hire</textarea>
                                         </div>
                                         <div class="col-12">
                                             <div class="d-flex justify-content-end gap-3">
-                                                <button type="button" class="btn bg-green text-white px-4 py-3"><i class="fa-regular fa-floppy-disk pe-2"></i>Save as Draft</button>
-                                                <a href="approval-queue.html" class="btn bg-blue text-white px-4 py-3">Submit for Approval <i class="fa-solid fa-chevron-right ps-2"></i></a>
+                                                <button type="button" class="btn bg-green px-4 py-3"><i class="fa-regular fa-floppy-disk me-2"></i>Save as Draft</button>
+                                                <a href="approval-queue.html" class="btn bg-blue px-4 py-3">Submit for Approval <i class="fa-solid fa-chevron-right ps-2"></i></a>
                                             </div>
                                         </div>
                                     </div>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Eazy Flow</title>
+        <link href="assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+        <link href="assets/vendor/fontawesome/css/all.css" rel="stylesheet">
+        <link href="assets/vendor/select2/select2.min.css" rel="stylesheet" >
+        <link href="assets/vendor/summernote/summernote.min.css" rel="stylesheet" >
+        <link href="assets/css/outlined.css" rel="stylesheet">
+        <link href="assets/css/inter.css" rel="stylesheet">
+        <link href="assets/css/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+       <div class="wrapper">
+            <aside class="sidebar d-flex flex-column p-3">
+                <div class="d-flex align-items-center mb-4 px-2">
+                    <div class="custom-bg rounded-3 p-2 me-2 w-10 h-10">
+                        <span class="material-symbols-outlined text-white">dataset</span>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold text-uppercase mb-0">Eazyflow</h6>
+                        <p class="text-muted mb-0 font-10">HCM ORCHESTRATOR</p>
+                    </div>
+                </div>
+
+                <nav class="nav flex-column">
+                    <a class="nav-link active menu-toggle" href="#recruitment" data-bs-toggle="collapse">
+                        <div class="d-flex justify-content-between w-100">
+                            <div class="d-flex align-items-center">
+                                <span class="material-symbols-outlined me-3">person_search</span>
+                                <span>Recruitment</span>
+                            </div>
+                            <span class="material-symbols-outlined arrow">chevron_right</span>
+                        </div>
+                    </a>
+                    <div id="recruitment" class="collapse show">
+                       <ul class="nav flex-column ms-3 mt-3 gap-2">
+                            <li class="nav-item">
+                                <a class="nav-link" href="initiate-request.html">
+                                    <span class="material-symbols-outlined pe-3">tips_and_updates</span>
+                                    Initiate Request
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="approval-queue.html">
+                                    <span class="material-symbols-outlined pe-3">approval</span>
+                                    Approval Queue
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="requisition.html">
+                                    <span class="material-symbols-outlined pe-3">article</span>
+                                    Requisition
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="job-creation.html">
+                                    <span class="material-symbols-outlined pe-3">work</span>
+                                    Job Creation
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="job-list.html">
+                                    <span class="material-symbols-outlined pe-3">work</span>
+                                    Jobs List
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="recruitment.html">
+                                    <span class="material-symbols-outlined pe-3">person_search</span>
+                                    Recruitment
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+
+                <div class="mt-auto border-top pt-3">
+                    <a class="nav-link" href="#">
+                        <span class="material-symbols-outlined me-3">settings</span>
+                        Settings
+                    </a>
+                    <a class="nav-link" href="#">
+                        <span class="material-symbols-outlined me-3">contact_support</span>
+                        Support
+                    </a>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <header class="border-bottom px-4 py-3 d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="flex-grow-1">
+                            <div class="input-group">
+                                <span class="input-group-text bg-white border-0">
+                                    <span class="material-symbols-outlined">search</span>
+                                </span>
+                                <input type="text" class="form-control bg-white border-0 shadow-none" placeholder="Search talent pool...">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="p-2 d-flex align-items-center">
+                            <span class="material-symbols-outlined">notifications</span>
+                        </div>
+                        <div class="p-2 d-flex align-items-center">
+                            <span class="material-symbols-outlined">help_outline</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 border-start border-2 border-secondary">
+                            <div class="text-end ps-3">
+                                <p class="font-12 mb-0 fw-bold">Basit Awan</p>
+                                <p class="font-10 mb-0 fw-medium">HR Manager</p>
+                            </div>
+                            <img src="assets/images/user/unnamed.png" class="rounded-3 profile-image" alt="Profile">
+                        </div>
+                    </div>
+                </header>
+
+                <div class="content-scroll" id="create">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="d-flex gap-3 mb-3">
+                                <span class="badge bg-success-subtle text-success font-12 mb-0 rounded-pill">Job Details</span>
+                                <!-- <span class="badge bg-primary-subtle text-primary font-12 mb-0 rounded-pill">Step 6 of 7</span> -->
+                            </div>
+                            <div class="d-flex justify-content-between align-items-end">
+                                <div>
+                                    <h1 class="mb-0">.Net Developer</h1>
+                                    <p class="text-muted mb-0">Define the core narrative and requirements for this role.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-4">
+                        <div class="col-12">
+                            <div class="card custom-card">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="d-flex flex-wrap gap-3">
+                                            <span class="d-flex align-items-center gap-1">
+                                                <i class="fa-regular fa-briefcase"></i>
+                                                Web Developer
+                                            </span> 
+                                            <span class="d-flex align-items-center gap-1">
+                                                <i class="fa-regular fa-location-pin"></i>
+                                                Karachi
+                                            </span>
+                                            <span class="d-flex align-items-center gap-1">
+                                                <i class="fa-regular fa-clock"></i>
+                                                Full Time
+                                            </span>
+                                            <span class="d-flex align-items-center gap-1">
+                                                <i class="fa-regular fa-briefcase"></i>
+                                                Mid Level
+                                            </span>
+                                        </div>
+                                        <hr class="my-4 mx-0">
+                                        <h4 class="border-green ps-3">Description</h4>
+                                        <p class="mb-0">The ideal candidate will be responsible for designing, developing, testing and maintaining high-performance, scalable and secure web applications using the .Net Core framework.</p>
+                                        <h4 class="border-green ps-3 mt-5">Requirements</h4>
+                                        <ol class="mb-0">
+                                            <li>Design, develop and maintain web applications using the .NET Core  homework</li>
+                                            <li>Proven experience as a .Net Core Developer or similar role.</li>
+                                            <li>Strong proficiency in C# and the .NET Core framework.</li>
+                                            <li>Experience with front-end technologies such as HTML, CSS, JavaScript, and modern JavaScript frameworks (e.g., React, Angular, or Vue.js).</li>
+                                            <li>Knowledge of relational databases, SQL, and ORM frameworks (Entity Framework).</li>
+                                            <li>Education BS(CS) from reputable university.</li>
+                                        </ol>
+                                        <h4 class="border-green ps-3 mt-5">Core Skills and Qualifications</h4>
+                                        <ul class="mb-0">
+                                            <li><b>Languages:</b> Proficiency in C# is essential, with potential requirements for VB.NET.</li>
+                                            <li><b>Frameworks/Platforms:</b> Strong knowledge of .NET Framework, .NET Core, or modern .NET (5+).</li>
+                                            <li><b>Web Technologies:</b> ASP.NET MVC, ASP.NET Core, and front-end tools like HTML5, CSS3, and JavaScript.</li>
+                                            <li><b>Databases:</b> Proficiency in SQL Server or other RDBMS.</li>
+                                            <li><b>Tools:</b> Familiarity with Git, Visual Studio, and DevOps tools like Azure DevOps, Jenkins, or Octopus Deploy</li>
+                                        </ul>
+                                        <div class="mt-4 text-end">
+                                            <a href="candidate-form.html" class="btn bg-blue px-4 py-2">Apply Here<i class="fa-solid fa-arrow-right ms-2"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </body>
+
+    <script type="text/javascript" src="assets/vendor/jquery/jquery.min.js"></script>
+    <script type="text/javascript" src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+</html>

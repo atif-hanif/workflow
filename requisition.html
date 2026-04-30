@@ -60,6 +60,18 @@
                                     Job Creation
                                 </a>
                             </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="job-list.html">
+                                    <span class="material-symbols-outlined pe-3">work</span>
+                                    Jobs List
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="recruitment.html">
+                                    <span class="material-symbols-outlined pe-3">person_search</span>
+                                    Recruitment
+                                </a>
+                            </li>
                         </ul>
                     </div>
                 </nav>
@@ -119,7 +131,7 @@
                                     <p class="text-muted mb-0">Manage and process approved hiring request from organizational leadership.</p>
                                 </div>
                                 <div>
-                                    <button type="button" class="btn bg-green text-white px-4 py-2"><i class="fa-solid fa-filter pe-2"></i>Filter</button>
+                                    <button type="button" class="btn bg-green text-white px-4 py-2"><i class="fa-solid fa-filter me-2"></i>Filter</button>
                                 </div>
                             </div>
                         </div>
@@ -187,11 +199,10 @@
                                     </div>
                                     <div class="d-flex flex-column align-items-end gap-2">
                                         <div class="d-flex">
-                                            <img alt="Approver" class="w-8 h-8 rounded-pill" data-alt="portrait of a male CEO in a minimalist white background" src="assets/images/user/user-2.png" />
-                                            <img alt="Approver" class="w-8 h-8 rounded-pill border-2 border-white ms-n3" data-alt="portrait of a female department manager in a modern office" src="assets/images/user/user-3.png" />
-                                            <div class="w-8 h-8 rounded-pill bg-secondary text-white d-flex align-items-center justify-content-center font-12  ms-n3">+2</div>
+                                            <img alt="Approver" class="w-8 h-8 rounded-pill" data-alt="portrait of a male CEO in a minimalist white background" src="assets/images/user/user-2.png">
+                                            <img alt="Approver" class="w-8 h-8 rounded-pill border-2 border-white ms-n3" data-alt="portrait of a female department manager in a modern office" src="assets/images/user/user-3.png">
                                         </div>
-                                        <p class="font-12 fw-bold text-uppercase">Approved by CEO &amp; HR Lead</p>
+                                        <p class="font-12 fw-bold text-uppercase">Approved by CEO &amp; HR</p>
                                     </div>
                                 </div>
                                 <div class="mt-5 d-flex flex-row justify-content-between align-items-center gap-4">
@@ -210,7 +221,7 @@
                                         </div>
                                     </div>
                                     <div class="d-flex gap-3">
-                                        <button type="button" class="btn bg-green text-white px-4 py-2"><i class="fa-regular fa-eye pe-2"></i>View Details</button>
+                                        <button type="button" class="btn bg-green text-white px-4 py-2" data-bs-toggle="modal" data-bs-target="#viewDetails"><i class="fa-regular fa-eye me-2"></i>View Details</button>
                                         <button onclick="showProcess()" class="btn bg-blue text-white px-4 py-2e">Process Request <i class="fa-solid fa-chevron-right ps-2"></i></button>
                                     </div>
                                 </div>
@@ -243,10 +254,10 @@
                                     </div>
                                     <div class="d-flex flex-column align-items-end gap-2">
                                         <div class="d-flex">
-                                            <img alt="Approver" class="w-8 h-8 rounded-pill" data-alt="portrait of a male CEO in a minimalist white background" src="assets/images/user/user-2.png" />
-                                            <div class="w-8 h-8 rounded-pill bg-secondary text-white d-flex align-items-center justify-content-center font-12 ms-n3">+1</div>
+                                            <img alt="Approver" class="w-8 h-8 rounded-pill" data-alt="portrait of a male CEO in a minimalist white background" src="assets/images/user/user-2.png">
+                                            <img alt="Approver" class="w-8 h-8 rounded-pill border-2 border-white ms-n3" data-alt="portrait of a female department manager in a modern office" src="assets/images/user/user-3.png">
                                         </div>
-                                        <p class="font-12 fw-bold text-uppercase">Approved by CEO &amp; HR Lead</p>
+                                        <p class="font-12 fw-bold text-uppercase">Approved by CEO &amp; HR</p>
                                     </div>
                                 </div>
                                 <div class="mt-5 d-flex flex-row justify-content-between align-items-center gap-4">
@@ -265,7 +276,7 @@
                                         </div>
                                     </div>
                                     <div class="d-flex gap-3">
-                                        <button type="button" class="btn bg-green text-white px-4 py-2"><i class="fa-regular fa-eye pe-2"></i>View Details</button>
+                                        <button type="button" class="btn bg-green text-white px-4 py-2" data-bs-toggle="modal" data-bs-target="#viewDetails"><i class="fa-regular fa-eye me-2"></i>View Details</button>
                                         <button onclick="showProcess()" class="btn bg-blue text-white px-4 py-2e">Process Request <i class="fa-solid fa-chevron-right ps-2"></i></button>
                                     </div>
                                 </div>
@@ -300,7 +311,7 @@
                                         <div class="d-flex">
                                             <img alt="Approver" class="w-8 h-8 rounded-pill" data-alt="portrait of a male CEO in a minimalist white background" src="assets/images/user/user-2.png" />
                                         </div>
-                                        <p class="font-12 fw-bold text-uppercase">Approved by CEO &amp; HR Lead</p>
+                                        <p class="font-12 fw-bold text-uppercase">Approved by CEO</p>
                                     </div>
                                 </div>
                                 <div class="mt-5 d-flex flex-row justify-content-between align-items-center gap-4">
@@ -319,7 +330,7 @@
                                         </div>
                                     </div>
                                     <div class="d-flex gap-3">
-                                        <button type="button" class="btn bg-green text-white px-4 py-2"><i class="fa-regular fa-eye pe-2"></i>View Details</button>
+                                        <button type="button" class="btn bg-green text-white px-4 py-2" data-bs-toggle="modal" data-bs-target="#viewDetails"><i class="fa-regular fa-eye me-2"></i>View Details</button>
                                         <button onclick="showProcess()" class="btn bg-blue text-white px-4 py-2e">Process Request <i class="fa-solid fa-chevron-right ps-2"></i></button>
                                     </div>
                                 </div>
@@ -351,8 +362,8 @@
                                         <img alt="Initiator profile" src="assets/images/user/unnamed.png" class="img-fluid rounded">
                                     </div>
                                     <div>
-                                        <h3 class="text-title-md fw-semibold mb-1">Sent to: Sarah Jenkins</h3>
-                                        <p class="mb-0">Senior Hiring Manager • Product Engineering</p>
+                                        <h3 class="text-title-md fw-semibold mb-1">Sent to: Basit</h3>
+                                        <p class="mb-0">HR Manager</p>
                                         <div class="mt-1 d-flex align-items-center gap-2 font-14 text-green fw-semibold">
                                             <i class="fa-regular fa-clock"></i>
                                             <span>Awaiting response (Est. 2-4 hours)</span>
@@ -369,7 +380,7 @@
                                     <div class="col-md-4">
                                         <div class="card h-100 p-4 rounded bd-gray">
                                             <label class="block text-label-sm font-bold text-on-surface-variant mb-2 uppercase tracking-wider">Position Title</label>
-                                            <p class="text-body-md fw-bold text-blue">Senior Cloud Architect</p>
+                                            <p class="text-body-md fw-bold text-blue">Dot Net Developer</p>
                                         </div>
                                     </div>
                                     <div class="col-md-4">
@@ -387,8 +398,8 @@
                         <div class="col-lg-3">
                             <div class="card custom-card">
                                 <div class="d-grid gap-2">
-                                    <button type="button" class="btn bg-blue text-white px-4 py-3">Send To Initiator <i class="fa-solid fa-chevron-right ps-2"></i></button>
-                                    <button type="button" onclick="showInbox()" class="btn bg-red px-4 py-3"><i class="fa-solid fa-arrow-left pe-2"></i>Back</button>
+                                    <a type="button" href="job-creation.html" class="btn bg-blue text-white px-4 py-3">Send To HR <i class="fa-solid fa-chevron-right ps-2"></i></a>
+                                    <button type="button" onclick="showInbox()" class="btn bg-red px-4 py-3"><i class="fa-solid fa-arrow-left me-2"></i>Back</button>
                                 </div>
                             </div>
                             <div class="card custom-card bg-warning-subtle text-warning mt-3">
@@ -396,7 +407,7 @@
                                     <i class="fa-solid fa-circle-info"></i>
                                     <div>
                                         <h5 class="fw-bold text-warning text-uppercase mb-1">Recruiter Note</h5>
-                                        <p class="mb-0">An automated reminder will be sent to the Initiator if no action is taken within 24 hours. </p>
+                                        <p class="mb-0">An automated reminder will be sent to the HR if no action is taken within 24 hours. </p>
                                     </div>
                                 </div>
                             </div>
@@ -404,6 +415,53 @@
                     </div>
                 </div>
             </main>
+
+            <div class="modal fade" id="viewDetails" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="exampleModalLabel">Requisition Details</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="row mt-4">
+                                <div class="col-md-6 mb-3">
+                                    <span class="text-muted font-14">Position Title</span>
+                                    <p class="mb-0 fw-bold">Dot Net Developer</p>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <span class="text-muted font-14">Department</span>
+                                    <p class="mb-0 fw-bold">Web Developer</p>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <span class="text-muted font-14">Hiring Manager</span>
+                                    <p class="mb-0 fw-bold">Furqan</p>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <span class="text-muted font-14">Budget</span>
+                                    <p class="mb-0 fw-bold">Rs. 35,000</p>
+                                </div>
+                                <div class="col-12 mb-3">
+                                    <span class="text-muted font-14">Reason For Hire (Initiator Comments)</span>
+                                    <p class="mb-0 fw-bold">Scaling the Core Experience team to support the new enterprise vertical.</p>
+                                </div>
+                                <div class="col-12">
+                                    <label for="business" class="form-label">Decision Comments (HR Comments)</label>
+                                    <p class="mb-0 fw-bold">Provide context for your approval or specific reasons for rejection</p>
+                                </div>
+                                <div class="col-12">
+                                    <label for="business" class="form-label">Decision Comments (CEO Comments)</label>
+                                    <p class="mb-0 fw-bold">Provide context for your approval or specific reasons for rejection</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn bg-red" data-bs-dismiss="modal"><i class="fa-solid fa-xmark me-2"></i>Close</button>
+                            <button type="button" class="btn bg-blue"><i class="fa-regular fa-floppy-disk me-2"></i>Save changes</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </body>
 

@@ -62,6 +62,18 @@
                                     Job Creation
                                 </a>
                             </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="job-list.html">
+                                    <span class="material-symbols-outlined pe-3">work</span>
+                                    Jobs List
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="recruitment.html">
+                                    <span class="material-symbols-outlined pe-3">person_search</span>
+                                    Recruitment
+                                </a>
+                            </li>
                         </ul>
                     </div>
                 </nav>
@@ -121,9 +133,9 @@
                                     <p class="text-muted mb-0">Define the core narrative and requirements for this role.</p>
                                 </div>
                                 <div>
-                                    <button type="button" class="btn bg-green text-white px-4 py-2"><i class="fa-regular fa-upload pe-2"></i>Upload JD</button>
-                                    <button type="button" class="btn bg-blue text-white px-4 py-2"><i class="fa-regular fa-floppy-disk pe-2"></i>Save Draft</button>
-                                    <button type="button" onclick="showPosts()" class="btn bg-blue text-white px-4 py-2"><i class="fa-regular fa-floppy-disk pe-2"></i>Submit</button>
+                                    <button type="button" class="btn bg-green text-white px-4 py-2"><i class="fa-regular fa-upload me-2"></i>Upload JD</button>
+                                    <button type="button" class="btn bg-blue text-white px-4 py-2"><i class="fa-regular fa-floppy-disk me-2"></i>Save Draft</button>
+                                    <button type="button" onclick="showPosts()" class="btn bg-blue text-white px-4 py-2"><i class="fa-regular fa-floppy-disk me-2"></i>Submit</button>
                                 </div>
                             </div>
                         </div>
@@ -147,7 +159,11 @@
                                             </select>
                                         </div>
                                         <div class="col-md-6 mb-3">
-                                            <label for="key_skills" class="form-label">Key Skills</label>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <label for="key_skills" class="form-label mb-0">Key Skills</label>
+                                                <button type="button" class="btn float-end text-blue"><i class="fa-solid fa-plus me-2"></i>Add Skills</button>
+                                            </div>
+                                            
                                             <select class="form-select" id="key_skills" multiple>
                                                 <option value="dot-net">Dot Net</option>
                                                 <option value="javascript">JavaScript</option>
@@ -253,9 +269,10 @@
                                             <li><b>Tools:</b> Familiarity with Git, Visual Studio, and DevOps tools like Azure DevOps, Jenkins, or Octopus Deploy</li>
                                         </ul>
                                         <div class="mt-4 text-end">
-                                            <button type="button" onclick="showCreate()" class="btn bg-red text-white px-4 py-2"><i class="fa-solid fa-arrow-left pe-2"></i>Back to Details</button>
-                                            <button type="button" class="btn bg-green text-white px-4 py-2"><i class="fa-regular fa-floppy-disk pe-2"></i>Save as Template</button>
-                                            <button type="button" class="btn bg-blue text-white px-4 py-2"><i class="fa-regular fa-floppy-disk pe-2"></i>Publish Job Post</button>
+                                            <button type="button" class="btn bg-blue px-4 py-2"><i class="fa-brands fa-linkedin me-2"></i>Linkedin</button>
+                                            <button type="button" onclick="showCreate()" class="btn bg-red px-4 py-2"><i class="fa-solid fa-arrow-left me-2"></i>Back to Details</button>
+                                            <button type="button" class="btn bg-green px-4 py-2"><i class="fa-regular fa-floppy-disk me-2"></i>Save as Template</button>
+                                            <a href="job-list.html" class="btn bg-blue px-4 py-2"><i class="fa-regular fa-floppy-disk me-2"></i>Publish Job Post</a>
                                         </div>
                                     </div>
                                 </div>

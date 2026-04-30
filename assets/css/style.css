@@ -222,8 +222,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .users {
-    width: 30px;
-    height: 30px;
+    width: 32px;
+    height: 32px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -354,8 +354,15 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--purple-color);
 }
 
+.btn-check:checked+.btn-secondary, .btn-secondary.active, .btn-secondary.show, .btn-secondary:first-child:active, :not(.btn-check)+.btn-secondary:active {
+    color: var(--white-color) !important;
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
 .bg-blue {
     background-color: var(--primary-color);
+    color: var(--white-color);
 }
 
 .bg-blue:hover {
@@ -370,8 +377,15 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--primary-color) !important;
 }
 
+.btn-check:checked+.bg-blue, .bg-blue.active, .bg-blue.show, .bg-blue:first-child:active, :not(.btn-check)+.bg-blue:active {
+    color: var(--white-color) !important;
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
 .bg-green {
     background-color: var(--third-color);
+    color: var(--white-color);
 }
 
 .bg-green:hover {
@@ -386,6 +400,12 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--third-color) !important;
 }
 
+.btn-check:checked+.bg-green, .bg-green.active, .bg-green.show, .bg-green:first-child:active, :not(.btn-check)+.bg-green:active {
+    color: var(--white-color) !important;
+    background-color: var(--third-color);
+    border-color: var(--third-color);
+}
+
 .bg-red {
     background-color: var(--red-color);
     color: var(--white-color);
@@ -395,6 +415,18 @@ h1, h2, h3, h4, h5, h6 {
     border: 1px solid var(--red-color);
     background-color: transparent;
     color: var(--red-color) !important;
+}
+
+.bg-red:focus-visible {
+    border: 1px solid var(--red-color);
+    background-color: transparent;
+    color: var(--red-color) !important;
+}
+
+.btn-check:checked+.bg-red, .bg-red.active, .bg-red.show, .bg-red:first-child:active, :not(.btn-check)+.bg-red:active {
+    color: var(--white-color) !important;
+    background-color: var(--third-color);
+    border-color: var(--third-color);
 }
 
 .bg-purple {
@@ -437,12 +469,6 @@ h1, h2, h3, h4, h5, h6 {
 
 .third-progress-bar {
     background-color: var(--third-color);
-}
-
-.btn-check:checked+.btn, .btn.active, .btn.show, .btn:first-child:active, :not(.btn-check)+.btn:active {
-    color: var(--white-color);
-    background-color: var(--primary-color);
-    border-color: var(--primary-color);
 }
     
 .arrow {
@@ -542,4 +568,14 @@ h1, h2, h3, h4, h5, h6 {
 .form-control, .form-select, .select2-container--default .select2-selection--multiple {
     padding: 12px;
     border: 1px solid #dee2e6;
+}
+
+.dropzone {
+    border: 2px solid #dee2e6 !important;
+    border-style: dashed !important;
+    border-radius: 6px !important;
+}
+
+.dropzone:hover {
+    cursor: pointer;
 }

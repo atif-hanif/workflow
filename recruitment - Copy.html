@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Eazy Flow</title>
+        <link href="assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+        <link href="assets/vendor/fontawesome/css/all.css" rel="stylesheet">
+        <link href="assets/css/outlined.css" rel="stylesheet">
+        <link href="assets/css/inter.css" rel="stylesheet">
+        <link href="assets/css/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+       <div class="wrapper">
+            <aside class="sidebar d-flex flex-column p-3">
+                <div class="d-flex align-items-center mb-4 px-2">
+                    <div class="custom-bg rounded-3 p-2 me-2 w-10 h-10">
+                        <span class="material-symbols-outlined text-white">dataset</span>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold text-uppercase mb-0">Eazyflow</h6>
+                        <p class="text-muted mb-0 font-10">HCM ORCHESTRATOR</p>
+                    </div>
+                </div>
+
+                <nav class="nav flex-column">
+                    <a class="nav-link active" href="recruitment.html">
+                        <span class="material-symbols-outlined me-3">person_search</span>
+                        <span>Recruitment</span>
+                    </a>
+                    <a class="nav-link" href="onboarding.html">
+                        <span class="material-symbols-outlined me-3">group_add</span>
+                        Onboarding
+                    </a>
+                    <a class="nav-link" href="development.html">
+                        <span class="material-symbols-outlined me-3">trending_up</span>
+                        Development
+                    </a>
+                    <a class="nav-link" href="payroll.html">
+                        <span class="material-symbols-outlined me-3">payments</span>
+                        Payroll
+                    </a>
+                    <a class="nav-link" href="engagement.html">
+                        <span class="material-symbols-outlined me-3">favorite</span>
+                        Engagement
+                    </a>
+                    <a class="nav-link" href="#">
+                        <span class="material-symbols-outlined me-3">group_remove</span>
+                        Offboarding
+                    </a>
+                </nav>
+
+                <div class="mt-auto border-top pt-3">
+                    <a class="nav-link" href="#">
+                        <span class="material-symbols-outlined me-3">settings</span>
+                        Settings
+                    </a>
+                    <a class="nav-link" href="#">
+                        <span class="material-symbols-outlined me-3">contact_support</span>
+                        Support
+                    </a>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <header class="border-bottom px-4 py-3 d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center gap-3">
+                        <h5 class="fw-bold mb-0">Recruitment Dashboard</h5>
+                        <div class="flex-grow-1 mx-5">
+                            <div class="input-group">
+                                <span class="input-group-text bg-white border-0">
+                                    <span class="material-symbols-outlined">search</span>
+                                </span>
+                                <input type="text" class="form-control bg-white border-0 shadow-none" placeholder="Search talent pool...">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="p-2 d-flex align-items-center">
+                            <span class="material-symbols-outlined">notifications</span>
+                        </div>
+                        <div class="p-2 d-flex align-items-center">
+                            <span class="material-symbols-outlined">help_outline</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 border-start border-2 border-secondary">
+                            <div class="text-end ps-3">
+                                <p class="font-12 mb-0 fw-bold">Sarah Jenkins</p>
+                                <p class="font-10 mb-0 fw-medium">HR Coordinator</p>
+                            </div>
+                            <img src="assets/images/user/unnamed.png" class="rounded-3 profile-image" alt="Profile">
+                        </div>
+                        
+                    </div>
+                </header>
+
+                <div class="content-scroll">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h1 class="mb-0">Recruitment Dashboard</h1>
+                            <p class="text-muted mb-0">Real-time overview of your organization growth.</p>
+                        </div>
+                        <button class="btn custom-btn font-14 p-3 fw-bold">
+                            <i class="fa-solid fa-circle-plus"></i> Post New Job
+                        </button>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            
+                            <div class="card custom-card p-4 mb-5">
+                                <div class="row align-items-center">
+                                    <div class="col-md-8">
+                                        
+                                        <div class="d-flex gap-5">
+                                            <div>
+                                                <div class="metric-label">Total Applicants</div>
+                                                <p class="fs-4 fw-bold mb-0">1,284</p>
+                                                <p class="badge bg-success-subtle text-success font-10 mb-0">+12% this week</p>
+                                            </div>
+                                            <div class="border-start border-4 ps-3">
+                                                <div class="metric-label">Time to Hire</div>
+                                                <p class="fs-4 fw-bold mb-0">18.4 <small class="text-muted fs-6">Days</small></p>
+                                                <p class="badge bg-primary-subtle text-primary font-10 mb-0">-2.5d vs target</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 text-end">
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- <div class="col-lg-4">
+                            <div class="bg-tertiary-container rounded-4 px-4 pt-4 pb-5 text-white mb-5 position-relative overflow-hidden">
+                                <span class="material-symbols-outlined mb-4 text-3xl">auto_awesome</span>
+                                <h5 class="fw-bold text-white">Smart Match AI</h5>
+                                <p class="text-tertiary">34 high-quality candidates identified for 'Lead UX Designer'.</p>
+                                <a href="#" class="text-white fw-bold text-decoration-none border-tertiary">Review Pool</a>
+                            </div>
+                        </div> -->
+                    </div>
+                    
+                    <div class="row mb-4">
+                        <div class="col-12">
+                            <div class="d-flex align-items-center justify-content-between mb-6">
+                                <h4 class="fw-bold d-flex align-items-center gap-2">
+                                    <span class="material-symbols-outlined text-secondary">analytics</span>
+                                    Candidate Pipeline
+                                </h4>
+                                <div class="d-flex gap-2">
+                                    <button class="btn px-3 py-1.5 rounded-lg light-btn fw-bold text-xs">All Roles</button>
+                                    <button class="btn px-3 py-1.5 rounded-lg bg-white fw-bold text-xs">Weekly</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-4 col-lg-3">
+                            <div class="pipeline-column border-top border-secondary border-3">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <span class="metric-label">Applied</span>
+                                    <span class="fw-bold">452</span>
+                                </div>
+                                <div class="candidate-card">
+                                    <div class="d-flex align-items-center gap-3 mb-2">
+                                        <div class="bg-secondary text-white rounded-circle title">MT</div>
+                                        <p class="font-12 fw-bold mb-0">Marcus Thorne</p>
+                                    </div>
+                                    <p class="text-muted mb-0 font-10">Senior Architect • 2h ago</p>
+                                </div>
+                                <div class="candidate-card">
+                                    <div class="d-flex align-items-center gap-3 mb-2">
+                                        <div class="bg-secondary text-white rounded-circle title">EV</div>
+                                        <p class="font-12 fw-bold mb-0">Elena Vance</p>
+                                    </div>
+                                    <div class="text-muted mb-0 font-10">Senior Architect • 2h ago</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-lg-3">
+                            <div class="pipeline-column border-top border-primary border-3">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <span class="metric-label">Interview</span>
+                                    <span class="fw-bold">84</span>
+                                </div>
+                                <div class="candidate-card border-start border-primary border-4">
+                                    <div class="d-flex align-items-center gap-3 mb-2">
+                                        <div class="bg-primary text-white rounded-circle title">JS</div>
+                                        <p class="font-12 fw-bold mb-0">Jonathan Smith</p>
+                                    </div>
+                                    <div class="badge bg-primary-subtle text-primary font-10 p-1">
+                                        <i class="fa-regular fa-clock"></i> 2:00 PM
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-lg-3">
+                            <div class="pipeline-column border-top border-success border-3">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <span class="metric-label">Offer</span>
+                                    <span class="fw-bold">12</span>
+                                </div>
+                                <div class="candidate-card">
+                                    <div class="d-flex align-items-center gap-3 mb-2">
+                                        <div class="bg-secondary text-white rounded-circle title">MT</div>
+                                        <p class="font-12 fw-bold mb-0">Sarah Connor</p>
+                                    </div>
+                                    <p class="text-muted mb-0 font-10">Product Lead</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-lg-3">
+                            <div class="pipeline-column border-top border-success border-3">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <span class="metric-label">Hired</span>
+                                    <span class="fw-bold">28</span>
+                                </div>
+                                <div class="p-3 border-2 border-dashed border-secondary rounded d-flex flex-column align-items-center justify-content-center">
+                                    <span class="material-symbols-outlined font-36 mb-2">celebration</span>
+                                    <span class="font-12 font-bold uppercase">View Success Stories</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h4 class="fw-bold mb-4">Active Job Postings</h4>
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+                        <table class="table align-middle mb-0">
+                            <thead class="bg-light">
+                                <tr>
+                                    <th class="ps-4 py-3 font-14">Position Name</th>
+                                    <th class="py-3 font-14">Department</th>
+                                    <th class="py-3 font-14">Candidates</th>
+                                    <th class="py-3 font-14">Status</th>
+                                    <th class="py-3 pe-4 text-end font-14">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="ps-4 py-4">
+                                        <p class="fw-bold mb-0">Senior Software Engineer</p>
+                                        <p class="text-muted font-12 mb-0">Remote • Full-time</p>
+                                    </td>
+                                    <td><span class="text-secondary font-14 fw-medium">Engineering</span></td>
+                                    <td>
+                                        <div class="d-flex">
+                                            <div class="bg-secondary text-white rounded-circle users font-12">MT</div>
+                                            <div class="bg-secondary text-white rounded-circle users font-12 ms-n2">EV</div>
+                                            <div class="bg-secondary text-white rounded-circle users font-12 ms-n2">JS</div>
+                                            <div class="bg-success text-white rounded-circle users font-12 ms-n2">+14</div>
+                                        </div>
+                                    </td>
+                                    <td><div class="badge bg-success-subtle text-success d-inline-flex align-items-center rounded-pill"><div class="circle bg-success rounded me-2"></div>Active</div></td>
+                                    <td class="pe-4 text-end"><i class="fa-solid fa-ellipsis"></i></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </body>
+
+    <script type="text/javascript" src="assets/vendor/jquery/jquery.min.js"></script>
+    <script type="text/javascript" src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+</html>

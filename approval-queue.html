@@ -60,6 +60,18 @@
                                     Job Creation
                                 </a>
                             </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="job-list.html">
+                                    <span class="material-symbols-outlined pe-3">work</span>
+                                    Jobs List
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="recruitment.html">
+                                    <span class="material-symbols-outlined pe-3">person_search</span>
+                                    Recruitment
+                                </a>
+                            </li>
                         </ul>
                     </div>
                 </nav>
@@ -152,12 +164,13 @@
                                 <div class="row">
                                     <div class="col-12">
                                         <label for="business" class="form-label">Decision Comments</label>
-                                        <textarea class="form-control" id="business" rows="3">Provide context for your approval or specific reasons for rejection</textarea>
+                                        <textarea class="form-control" id="business" rows="3"></textarea>
                                     </div>
                                     <div class="col-12 mt-4">
                                         <div class="d-flex justify-content-end gap-3">
-                                            <button type="button" class="btn bg-red px-4 py-3"><i class="fa-solid fa-xmark pe-2"></i>Reject requisition</button>
-                                            <button type="button" onclick="showCEO()" class="btn bg-blue text-white px-4 py-3">Approve requisition <i class="fa-solid fa-chevron-right ps-2"></i></button>
+                                            <button type="button" class="btn bg-red text-white px-4 py-3"><i class="fa-solid fa-xmark me-2"></i>Reject Requisition</button>
+                                            <a href="initiate-request.html" class="btn bg-green text-white px-4 py-3"><i class="fa-solid fa-chevron-left me-2"></i>Back to Initiator </a>
+                                            <button type="button" onclick="showCEO()" class="btn bg-blue text-white px-4 py-3">Approve Requisition <i class="fa-solid fa-chevron-right ps-2"></i></button>
                                         </div>
                                     </div>
                                 </div>
@@ -235,21 +248,26 @@
                                         <span class="text-muted font-14">Budget</span>
                                         <p class="mb-0 fw-bold">Rs. 35,000</p>
                                     </div>
-                                    <div class="col-12">
-                                        <span class="text-muted font-14">Reason For Hire</span>
+                                    <div class="col-12 mb-3">
+                                        <span class="text-muted font-14">Reason For Hire (Initiator Comments)</span>
                                         <p class="mb-0 fw-bold">Scaling the Core Experience team to support the new enterprise vertical.</p>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="business" class="form-label">Decision Comments (HR Comments)</label>
+                                        <p class="mb-0 fw-bold">Provide context for your approval or specific reasons for rejection</p>
                                     </div>
                                 </div>
                             </div>
                             <div class="card custom-card">
                                 <div class="row">
                                     <div class="col-12">
-                                        <label for="business" class="form-label">Decision Comments</label>
-                                        <p class="mb-0 fw-bold">Provide context for your approval or specific reasons for rejection</p>
+                                        <label for="ceo_comments" class="form-label">Decision Comments</label>
+                                        <textarea class="form-control" id="ceo_comments" rows="3"></textarea>
                                     </div>
                                     <div class="col-12 mt-4">
                                         <div class="d-flex justify-content-end gap-3">
-                                            <button type="button" onclick="showManager()" class="btn bg-red px-4 py-3">Request More Info <i class="fa-regular fa-message ps-2"></i></button>
+                                            <button type="button" class="btn bg-red text-white px-4 py-3"><i class="fa-solid fa-xmark me-2"></i>Reject Requisition</button>
+                                            <button type="button" onclick="showManager()" class="btn bg-green px-4 py-3">Request More Info <i class="fa-regular fa-message ps-2"></i></button>
                                             <a href="requisition.html" class="btn bg-blue text-white px-4 py-3">Authorize Here <i class="fa-solid fa-arrow-right ps-2"></i></a>
                                         </div>
                                     </div>
